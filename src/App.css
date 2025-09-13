@@ -1,0 +1,154 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+ 
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* --- Global Styles --- */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 10px;
+  color: #333;
+}
+
+/* Centering the weather app container */
+.weatherApp {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* --- Search Box --- */
+/* form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+} */
+
+#city {
+  width: 250px;
+}
+
+/* MUI button customization */
+.MuiButton-contained {
+  background-color: #1976d2 !important;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.MuiButton-contained:hover {
+  background-color: #125ea8 !important;
+  transform: scale(1.05);
+}
+
+/* --- Info Card --- */
+.infoBox {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.MuiCard-root {
+  border-radius: 18px !important;
+  background: linear-gradient(145deg, #ffffff, #f3f3f3);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.3) !important;
+}
+
+.MuiCardMedia-root {
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.MuiTypography-h5 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1976d2;
+  font-weight: 700;
+}
+
+.MuiTypography-body2 {
+  padding-top: 10px;
+}
+
+.MuiTypography-body2 p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.MuiTypography-body2 i {
+  color: #d81b60; /* Pink accent */
+  font-weight: 600;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .weatherApp {
+    max-width: 90%;
+  }
+  #city {
+    width: 200px;
+  }
+}
